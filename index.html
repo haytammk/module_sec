@@ -1,0 +1,1348 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sécurité Informatique - Dashboard d'étude</title>
+  <link rel="stylesheet" href="styles.css?v=20260523">
+</head>
+<body>
+  <a class="skip-link" href="#main">Aller au contenu</a>
+
+  <aside class="sidebar" aria-label="Navigation principale">
+    <div class="brand">
+      <span class="brand-mark">SI</span>
+      <div>
+        <strong>Sécurité Informatique</strong>
+        <small>Learning system complet</small>
+      </div>
+    </div>
+
+    <div class="sidebar-search">
+      <label for="searchInput">Recherche</label>
+      <input id="searchInput" type="search" placeholder="Ex: ARP, DIC, GRANT, SYN...">
+      <span id="searchCount" class="search-count">Tout le cours</span>
+    </div>
+
+    <nav class="nav-list">
+      <a href="#overview">Vue globale</a>
+      <a href="#roadmap">Roadmap</a>
+      <a href="#chapter1">Chapitre 1 - Bases</a>
+      <a href="#chapter2">Chapitre 2 - Attaques</a>
+      <a href="#chapter3">Chapitre 3 - Cryptographie</a>
+      <a href="#chapter4">Chapitre 4 - Systèmes</a>
+      <a href="#chapter5">Chapitre 5 - Réseaux</a>
+      <a href="#chapter6">Chapitre 6 - BD & Web</a>
+      <a href="#revision">Révision</a>
+      <a href="#tests">Self-test</a>
+      <a href="#last-minute">Last Minute</a>
+    </nav>
+
+    <div class="sidebar-actions">
+      <button id="themeToggle" type="button">Mode clair</button>
+      <button id="resetProgress" type="button">Réinitialiser</button>
+    </div>
+  </aside>
+
+  <main id="main" class="main-shell">
+    <header class="hero" id="overview">
+      <div class="hero-copy">
+        <p class="eyebrow">Dashboard professionnel de préparation examen</p>
+        <h1>Apprendre la sécurité informatique comme un système, pas comme des chapitres isolés.</h1>
+        <p class="hero-text">
+          Ce tableau de bord relie les notions de base, les attaques, la cryptographie, la sécurité des systèmes,
+          la sécurité réseau et la sécurité des bases de données dans une progression unique.
+        </p>
+        <div class="hero-actions">
+          <a class="button primary" href="#roadmap">Commencer la roadmap</a>
+          <a class="button secondary" href="#last-minute">Révision dernière minute</a>
+        </div>
+      </div>
+      <div class="hero-panel" aria-label="Synthèse du cours">
+        <div class="metric">
+          <strong>6</strong>
+          <span>blocs de cours</span>
+        </div>
+        <div class="metric">
+          <strong>20%</strong>
+          <span>concepts à très fort rendement</span>
+        </div>
+        <div class="metric">
+          <strong>DIC</strong>
+          <span>fil conducteur: disponibilité, intégrité, confidentialité</span>
+        </div>
+      </div>
+    </header>
+
+    <section class="band">
+      <div class="section-heading">
+        <p class="eyebrow">Architecture mentale</p>
+        <h2>Le fil rouge du cours</h2>
+        <p>
+          Tout le cours suit la même logique: identifier ce qui a de la valeur, comprendre comment cela peut être attaqué,
+          puis choisir des contrôles adaptés.
+        </p>
+      </div>
+
+      <div class="flow-map">
+        <div>
+          <span>1</span>
+          <strong>Actif</strong>
+          <p>Donnée, serveur, logiciel, réputation, réseau, base de données.</p>
+        </div>
+        <div>
+          <span>2</span>
+          <strong>Vulnérabilité</strong>
+          <p>Faiblesse de conception, configuration, code, procédure ou usage.</p>
+        </div>
+        <div>
+          <span>3</span>
+          <strong>Menace</strong>
+          <p>Potentiel de violation qui peut exploiter la faiblesse.</p>
+        </div>
+        <div>
+          <span>4</span>
+          <strong>Attaque</strong>
+          <p>Action concrète: interception, modification, injection, DoS, malware.</p>
+        </div>
+        <div>
+          <span>5</span>
+          <strong>Risque</strong>
+          <p>Combinaison entre probabilité et gravité de l'impact.</p>
+        </div>
+        <div>
+          <span>6</span>
+          <strong>Contre-mesure</strong>
+          <p>Prévention, détection, correction, chiffrement, ACL, journalisation.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="band" id="roadmap">
+      <div class="section-heading">
+        <p class="eyebrow">Roadmap</p>
+        <h2>Plan d'apprentissage professionnel</h2>
+        <p>Travaille dans cet ordre. Chaque étape prépare la suivante et évite d'apprendre les mécanismes sans contexte.</p>
+      </div>
+
+      <div class="roadmap">
+        <label class="road-item"><input type="checkbox" data-progress="road-1"><span>1. Bases: DIC, actifs, vulnérabilité, menace, risque, contre-mesure.</span></label>
+        <label class="road-item"><input type="checkbox" data-progress="road-2"><span>2. Attaques: passives/actives, internes/externes, hackers, malware, injections.</span></label>
+        <label class="road-item"><input type="checkbox" data-progress="road-3"><span>3. Cryptographie: symétrique, asymétrique, hash, signature, certificats, PKI.</span></label>
+        <label class="road-item"><input type="checkbox" data-progress="road-4"><span>4. Systèmes: AAA, ACL, Linux users/groups/permissions, logs, audit, patching.</span></label>
+        <label class="road-item"><input type="checkbox" data-progress="road-5"><span>5. Réseaux: ARP, CAM, MAC spoofing, SYN flood, DHCP, pare-feu, VPN.</span></label>
+        <label class="road-item"><input type="checkbox" data-progress="road-6"><span>6. Bases de données et web: privilèges SQL, TLS, journalisation, injection SQL.</span></label>
+      </div>
+    </section>
+
+    <section class="band high-yield">
+      <div class="section-heading">
+        <p class="eyebrow">Les 20% les plus rentables</p>
+        <h2>À maîtriser avant tout</h2>
+      </div>
+      <div class="yield-grid">
+        <article data-search class="yield-card">
+          <strong>DIC + objectifs étendus</strong>
+          <p>Disponibilité, intégrité, confidentialité, authenticité, contrôle d'accès, non-répudiation, traçabilité.</p>
+        </article>
+        <article data-search class="yield-card">
+          <strong>Chaîne du risque</strong>
+          <p>Actif -> vulnérabilité -> menace -> attaque -> impact -> contre-mesure. Formule utile: risque = probabilité x gravité.</p>
+        </article>
+        <article data-search class="yield-card">
+          <strong>Classification d'attaques</strong>
+          <p>Interruption, interception, modification, fabrication; passives vs actives; internes vs externes.</p>
+        </article>
+        <article data-search class="yield-card">
+          <strong>Crypto combinée</strong>
+          <p>Asymétrique pour échanger la clé, symétrique pour chiffrer les données, hash pour intégrité, PKI pour confiance.</p>
+        </article>
+        <article data-search class="yield-card">
+          <strong>AAA et moindre privilège</strong>
+          <p>Authentification, autorisation, accounting. Interdiction par défaut et privilèges strictement nécessaires.</p>
+        </article>
+        <article data-search class="yield-card">
+          <strong>Attaques réseau classiques</strong>
+          <p>ARP spoofing, MAC flooding, port stealing, DHCP starvation/spoofing, SYN flood, DDoS.</p>
+        </article>
+        <article data-search class="yield-card">
+          <strong>SQL injection</strong>
+          <p>Entrée utilisateur interprétée comme SQL. Parade: requêtes préparées, validation, moindre privilège, logs.</p>
+        </article>
+        <article data-search class="yield-card">
+          <strong>Journalisation</strong>
+          <p>Logs système, application, réseau, accès, base de données. Ils soutiennent détection, audit, enquête et non-répudiation.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="chapter" id="chapter1">
+      <div class="chapter-title">
+        <p class="eyebrow">Chapitre 1</p>
+        <h2>Concepts de base de la sécurité informatique</h2>
+        <p>But: comprendre pourquoi on protège un SI, ce qu'on protège et comment décrire proprement un risque.</p>
+      </div>
+
+      <details class="concept-block" open data-search>
+        <summary><span>1. Importance de la sécurité dans les SI</span></summary>
+        <div class="concept-content">
+          <h3>Simple explanation</h3>
+          <p>Un système d'information est la mémoire et le moteur d'une organisation. S'il est détruit, falsifié ou exposé, l'entreprise perd de l'argent, de la confiance, son image et parfois sa capacité à fonctionner.</p>
+          <h3>Technical explanation</h3>
+          <p>Le SI contient les informations sur le fonctionnement, la clientèle, les produits, les processus et les décisions. Une attaque peut supprimer, altérer, falsifier ou diffuser des informations sensibles. La sécurité vise donc la protection des informations, la continuité d'activité et la réduction des risques.</p>
+          <h3>Key definitions</h3>
+          <ul>
+            <li><strong>SI:</strong> ensemble organisé de ressources permettant de collecter, traiter, stocker et diffuser l'information.</li>
+            <li><strong>Information sensible:</strong> information dont la fuite, modification ou perte cause un dommage.</li>
+            <li><strong>Continuité d'activité:</strong> capacité à maintenir ou reprendre les services malgré incident.</li>
+          </ul>
+          <h3>Important formulas</h3>
+          <p><code>Objectif sécurité = protéger les actifs + maintenir l'activité + réduire les risques</code></p>
+          <h3>Common traps/mistakes</h3>
+          <ul>
+            <li>Limiter la sécurité aux antivirus. Le cours montre qu'elle couvre aussi procédures, physique, réseau, systèmes et opérations.</li>
+            <li>Penser qu'une attaque cause seulement une panne. Elle peut aussi modifier discrètement les données ou détruire la confiance.</li>
+          </ul>
+          <h3>Easy points to memorize</h3>
+          <p>Protection des informations sensibles, continuité des activités, confiance des clients, réduction des risques.</p>
+          <h3>Strong exam points</h3>
+          <p>Explique toujours l'impact business: pertes financières, perte de confiance, image de marque, interruption des services.</p>
+          <h3>Mini example</h3>
+          <p>Une base clients volée expose des données personnelles; une base commandes falsifiée provoque erreurs de livraison; un serveur indisponible bloque la vente.</p>
+          <h3>Quick recap</h3>
+          <p>La sécurité du SI protège la valeur de l'organisation, pas seulement les machines.</p>
+        </div>
+      </details>
+
+      <details class="concept-block" data-search>
+        <summary><span>2. Classes de sécurité</span></summary>
+        <div class="concept-content">
+          <h3>Simple explanation</h3>
+          <p>La sécurité de l'information est le grand parapluie. Pour protéger une donnée, il faut protéger aussi les lieux, les ordinateurs, les communications et les opérations.</p>
+          <h3>Technical explanation</h3>
+          <p>Le cours distingue la sécurité de l'information, physique, informatique, des communications et opérationnelle. Les quatre dernières peuvent être vues comme des sous-classes nécessaires à la sécurité de l'information.</p>
+          <h3>Key definitions</h3>
+          <ul>
+            <li><strong>Sécurité de l'information:</strong> protège les informations contre falsification, suppression et diffusion non autorisée dans tous les traitements.</li>
+            <li><strong>Sécurité physique:</strong> contrôle l'accès physique aux ressources matérielles et logicielles, protège contre vol et dommages.</li>
+            <li><strong>Sécurité informatique:</strong> protège le système informatique par prévention, détection et réduction des actions non autorisées.</li>
+            <li><strong>Sécurité des communications:</strong> protège les systèmes connectés et les données circulant sur réseau.</li>
+            <li><strong>Sécurité opérationnelle:</strong> protège les opérations de l'organisation via gestion des risques.</li>
+          </ul>
+          <h3>Important formulas</h3>
+          <p><code>Sécurité information = physique + informatique + communications + opérationnelle</code></p>
+          <h3>Common traps/mistakes</h3>
+          <ul>
+            <li>Confondre sécurité informatique et sécurité de l'information: la première est une partie de la seconde.</li>
+            <li>Oublier que la sécurité opérationnelle analyse les opérations du point de vue pirate pour identifier les risques.</li>
+          </ul>
+          <h3>Easy points to memorize</h3>
+          <p>Physique protège les lieux; informatique protège systèmes et stockage; communications protège le réseau; opérationnelle protège les processus.</p>
+          <h3>Strong exam points</h3>
+          <p>Savoir classer un exemple: badge d'accès = physique; chiffrement TLS = communications; antivirus/ACL = informatique; procédure d'audit = opérationnelle.</p>
+          <h3>Mini example</h3>
+          <p>Un serveur de paie a besoin d'une salle verrouillée, d'un OS durci, d'un canal chiffré et d'une procédure d'accès validée.</p>
+          <h3>Quick recap</h3>
+          <p>La sécurité est multidimensionnelle: une donnée est aussi faible que le maillon le moins protégé.</p>
+        </div>
+      </details>
+
+      <details class="concept-block" data-search>
+        <summary><span>3. Actifs, vulnérabilités, menaces, attaques, risques</span></summary>
+        <div class="concept-content">
+          <h3>Simple explanation</h3>
+          <p>Un actif est quelque chose qui vaut la peine d'être protégé. Une vulnérabilité est une faiblesse. Une menace peut exploiter cette faiblesse. L'attaque est le passage à l'action. Le risque mesure le danger réel.</p>
+          <h3>Technical explanation</h3>
+          <p>Les actifs peuvent être matériels, logiciels, informationnels ou commerciaux. Les vulnérabilités peuvent venir de conception, configuration, mise en oeuvre ou mauvaises pratiques comme les mots de passe faibles. Une menace est un potentiel de violation; une attaque est une action non autorisée volontaire sur un actif.</p>
+          <h3>Key definitions</h3>
+          <ul>
+            <li><strong>Actif matériel:</strong> serveur, poste de travail, support amovible, équipement réseau.</li>
+            <li><strong>Actif logiciel:</strong> application, système d'exploitation, virtualisation, SGBD, aide à la décision.</li>
+            <li><strong>Actif informationnel:</strong> base de données, système de fichiers, informations de routage.</li>
+            <li><strong>Actif commercial:</strong> capital humain, réputation, image de l'organisation.</li>
+            <li><strong>Acteur de menace:</strong> personne, groupe, programme malveillant ou phénomène naturel qui réalise la menace.</li>
+            <li><strong>Victime:</strong> entité possédant des actifs ciblés.</li>
+            <li><strong>Contre-mesure:</strong> méthode, outil ou technique de prévention, détection ou récupération.</li>
+          </ul>
+          <h3>Important formulas</h3>
+          <p><code>Risque = probabilité qu'une menace exploite une vulnérabilité x gravité des conséquences</code></p>
+          <h3>Common traps/mistakes</h3>
+          <ul>
+            <li>Dire qu'une menace et une attaque sont identiques. La menace est le potentiel; l'attaque est l'action.</li>
+            <li>Oublier les actifs commerciaux comme réputation et image de marque.</li>
+          </ul>
+          <h3>Easy points to memorize</h3>
+          <p>Actif -> vulnérabilité -> menace -> attaque -> risque -> contre-mesure.</p>
+          <h3>Strong exam points</h3>
+          <p>Une bonne réponse d'examen relie toujours la mesure de sécurité au risque qu'elle réduit.</p>
+          <h3>Mini example</h3>
+          <p>Actif: base clients. Vulnérabilité: injection SQL. Menace: pirate externe. Attaque: requête malveillante. Risque: fuite de données. Contre-mesure: requêtes préparées, droits limités, logs.</p>
+          <h3>Quick recap</h3>
+          <p>Le vocabulaire du risque est la grammaire du cours entier.</p>
+        </div>
+      </details>
+
+      <details class="concept-block" data-search>
+        <summary><span>4. Objectifs de sécurité: DIC et objectifs étendus</span></summary>
+        <div class="concept-content">
+          <h3>Simple explanation</h3>
+          <p>La triade DIC dit: les services doivent être disponibles, les données doivent rester correctes, et seules les personnes autorisées doivent les voir.</p>
+          <h3>Technical explanation</h3>
+          <p>Disponibilité, intégrité et confidentialité sont les objectifs minimaux. Le cours ajoute authenticité, contrôle d'accès, non-répudiation et traçabilité pour obtenir une vision complète de la sécurité de l'information.</p>
+          <h3>Key definitions</h3>
+          <ul>
+            <li><strong>Disponibilité:</strong> ressource fonctionnelle lorsqu'une entité autorisée la demande.</li>
+            <li><strong>Intégrité:</strong> actif non modifié, détruit, falsifié ou perdu de manière non autorisée ou accidentelle.</li>
+            <li><strong>Confidentialité:</strong> données non divulguées à des entités non autorisées.</li>
+            <li><strong>Authenticité:</strong> identité vérifiable et digne de confiance.</li>
+            <li><strong>Contrôle d'accès:</strong> accès possible seulement pour les entités autorisées.</li>
+            <li><strong>Non-répudiation:</strong> impossibilité de nier une action ou une participation.</li>
+            <li><strong>Traçabilité:</strong> suivi et journalisation des actions exécutées.</li>
+          </ul>
+          <h3>Important formulas</h3>
+          <p><code>DIC = Disponibilité + Intégrité + Confidentialité</code></p>
+          <h3>Common traps/mistakes</h3>
+          <ul>
+            <li>Associer toutes les attaques à la confidentialité. Un DoS vise surtout la disponibilité.</li>
+            <li>Confondre authenticité et authentification: l'authentification est le processus qui vérifie l'authenticité d'une identité.</li>
+          </ul>
+          <h3>Easy points to memorize</h3>
+          <p>DIC + ACTN: Authenticité, Contrôle d'accès, Traçabilité, Non-répudiation.</p>
+          <h3>Strong exam points</h3>
+          <p>Associer chaque attaque à la propriété visée: interception -> confidentialité, interruption -> disponibilité, modification -> intégrité, fabrication -> authenticité.</p>
+          <h3>Mini example</h3>
+          <p>Un fichier salaire lu par un intrus viole la confidentialité; modifié par erreur viole l'intégrité; inaccessible le jour de paie viole la disponibilité.</p>
+          <h3>Quick recap</h3>
+          <p>DIC est la base; les objectifs étendus transforment la sécurité en système contrôlable et prouvable.</p>
+        </div>
+      </details>
+    </section>
+
+    <section class="chapter" id="chapter2">
+      <div class="chapter-title">
+        <p class="eyebrow">Chapitre 2</p>
+        <h2>Classification des attaques et vulnérabilités</h2>
+        <p>But: reconnaître les familles d'attaques, leurs objectifs, leurs mécanismes et les erreurs fréquentes d'analyse.</p>
+      </div>
+
+      <details class="concept-block" open data-search>
+        <summary><span>1. Types de pirates</span></summary>
+        <div class="concept-content">
+          <h3>Simple explanation</h3>
+          <p>Tous les hackers n'ont pas le même niveau ni la même intention. Certains aident à corriger, d'autres cherchent à nuire, contourner, détruire ou défendre une cause.</p>
+          <h3>Technical explanation</h3>
+          <p>Le cours distingue white hats, black hats, crackers, script-kiddies et hacktivistes selon expertise et motivation.</p>
+          <h3>Key definitions</h3>
+          <ul>
+            <li><strong>White hat:</strong> expert qui explore les SI pour découvrir et reporter des vulnérabilités.</li>
+            <li><strong>Black hat:</strong> pirate à intention malveillante, motivé par nuisance, vol ou profit.</li>
+            <li><strong>Cracker:</strong> contourne les protections de logiciels payants avec des cracks.</li>
+            <li><strong>Script-kiddie:</strong> non expert utilisant des outils existants, souvent pour destruction ou gain financier.</li>
+            <li><strong>Hacktiviste:</strong> motivé par idéologie, utilisant souvent le déni de service.</li>
+          </ul>
+          <h3>Important formulas</h3>
+          <p><code>Profil pirate = intention + expertise + méthode</code></p>
+          <h3>Common traps/mistakes</h3>
+          <ul>
+            <li>Mettre tous les hackers dans la même catégorie.</li>
+            <li>Oublier que la motivation influence le type d'attaque choisi.</li>
+          </ul>
+          <h3>Easy points to memorize</h3>
+          <p>White hat aide; black hat nuit; cracker casse les protections; script-kiddie utilise des outils; hacktiviste attaque pour une cause.</p>
+          <h3>Strong exam points</h3>
+          <p>On peut demander de classer un scénario: un employé qui vend des données n'est pas un hacktiviste, c'est un acteur interne malveillant.</p>
+          <h3>Mini example</h3>
+          <p>Un testeur d'intrusion mandaté est white hat; un groupe qui sature un site pour protester est hacktiviste.</p>
+          <h3>Quick recap</h3>
+          <p>La classification des pirates aide à anticiper objectifs, moyens et impacts.</p>
+        </div>
+      </details>
+
+      <details class="concept-block" data-search>
+        <summary><span>2. Classification par propriété visée</span></summary>
+        <div class="concept-content">
+          <h3>Simple explanation</h3>
+          <p>Une attaque peut couper un service, lire une donnée, modifier une donnée ou créer un faux objet. Chaque cas vise une propriété de sécurité différente.</p>
+          <h3>Technical explanation</h3>
+          <p>Le cours distingue interruption, interception, modification et fabrication. Cette grille relie directement les attaques aux objectifs DIC et à l'authenticité.</p>
+          <h3>Key definitions</h3>
+          <ul>
+            <li><strong>Interruption:</strong> actif détruit ou indisponible; vise la disponibilité.</li>
+            <li><strong>Interception:</strong> accès non autorisé à un actif; vise la confidentialité.</li>
+            <li><strong>Modification:</strong> accès non autorisé avec altération; vise l'intégrité.</li>
+            <li><strong>Fabrication:</strong> insertion d'un faux objet; vise l'authenticité.</li>
+          </ul>
+          <h3>Important formulas</h3>
+          <p><code>Interruption -> disponibilité | Interception -> confidentialité | Modification -> intégrité | Fabrication -> authenticité</code></p>
+          <h3>Common traps/mistakes</h3>
+          <ul>
+            <li>Classer une fabrication comme modification: dans la fabrication, l'attaquant crée un objet faux qui semble légitime.</li>
+            <li>Oublier qu'une attaque peut viser plusieurs propriétés.</li>
+          </ul>
+          <h3>Easy points to memorize</h3>
+          <p>Couper, écouter, changer, inventer.</p>
+          <h3>Strong exam points</h3>
+          <p>Cette correspondance est un classique d'examen: apprends-la comme une table de multiplication.</p>
+          <h3>Mini example</h3>
+          <p>Un faux ordre de virement est une fabrication; une modification du montant est une atteinte à l'intégrité.</p>
+          <h3>Quick recap</h3>
+          <p>Classer l'attaque par propriété visée donne directement la logique de défense.</p>
+        </div>
+      </details>
+
+      <details class="concept-block" data-search>
+        <summary><span>3. Attaques passives et actives</span></summary>
+        <div class="concept-content">
+          <h3>Simple explanation</h3>
+          <p>Une attaque passive observe sans changer. Une attaque active change, crée, rejoue ou bloque.</p>
+          <h3>Technical explanation</h3>
+          <p>La classification X.800/RFC 2828 sépare les attaques selon leurs effets sur les ressources. Les passives collectent de l'information; les actives modifient le flux, créent un faux flux ou perturbent le service.</p>
+          <h3>Key definitions</h3>
+          <ul>
+            <li><strong>Lecture du contenu des messages:</strong> interception de messages en clair ou communication vocale.</li>
+            <li><strong>Analyse du trafic:</strong> observation des structures, motifs et fréquences même si le contenu est chiffré.</li>
+            <li><strong>Mascarade:</strong> une entité prétend être une autre.</li>
+            <li><strong>Rejeu:</strong> capture puis retransmission d'une donnée pour produire un effet non autorisé.</li>
+            <li><strong>Modification des messages:</strong> changement, retard ou réorganisation de messages capturés.</li>
+            <li><strong>Déni de service:</strong> empêcher ou dégrader un service.</li>
+          </ul>
+          <h3>Important formulas</h3>
+          <p><code>Passive = observer | Active = altérer, injecter, rejouer, bloquer</code></p>
+          <h3>Common traps/mistakes</h3>
+          <ul>
+            <li>Dire que le chiffrement empêche toute attaque passive. Il cache le contenu, mais l'analyse du trafic peut rester possible.</li>
+            <li>Chercher à détecter une attaque passive seulement après coup. Le cours insiste sur la prévention, car elle laisse peu de traces.</li>
+          </ul>
+          <h3>Easy points to memorize</h3>
+          <p>Passif: écouter/analyser. Actif: mascarade/rejeu/modification/DoS.</p>
+          <h3>Strong exam points</h3>
+          <p>Les attaques passives sont difficiles à détecter; la prévention repose surtout sur le chiffrement et la réduction d'information visible.</p>
+          <h3>Mini example</h3>
+          <p>Lire un mot de passe en clair est passif; rejouer un ancien message d'authentification est actif.</p>
+          <h3>Quick recap</h3>
+          <p>Passif vole de l'information; actif change l'état du système.</p>
+        </div>
+      </details>
+
+      <details class="concept-block" data-search>
+        <summary><span>4. Attaques internes</span></summary>
+        <div class="concept-content">
+          <h3>Simple explanation</h3>
+          <p>Une attaque interne vient d'une personne ou entité déjà proche de l'organisation: employé, partenaire, client, prestataire. Elle est dangereuse car l'accès semble souvent légitime.</p>
+          <h3>Technical explanation</h3>
+          <p>Le cours indique que les attaques internes sont difficiles à détecter et prévenir, car les responsables disposent souvent de privilèges approuvés. Le rapport cité indique qu'environ 66% des experts jugent leurs organisations modérément à extrêmement vulnérables, et environ 52% trouvent ces attaques plus difficiles que les externes.</p>
+          <h3>Key definitions</h3>
+          <ul>
+            <li><strong>Employé inconscient:</strong> ne reconnaît pas la valeur des données et applique mal les bonnes pratiques.</li>
+            <li><strong>Employé négligent:</strong> non formé ou contournant les règles pour aller plus vite, vulnérable à l'ingénierie sociale.</li>
+            <li><strong>Employé malveillant:</strong> vole, détruit ou publie des données intentionnellement.</li>
+            <li><strong>Employé professionnel:</strong> exploite son expertise pour dépasser les protections et revendre des informations.</li>
+            <li><strong>Ingénierie sociale:</strong> manipulation de personnes pour les faire violer les procédures de sécurité.</li>
+            <li><strong>Ransomware:</strong> malware qui chiffre ou bloque les données et demande une rançon.</li>
+          </ul>
+          <h3>Important formulas</h3>
+          <p><code>Risque interne = privilège légitime + comportement dangereux ou intention malveillante</code></p>
+          <h3>Common traps/mistakes</h3>
+          <ul>
+            <li>Croire que le danger vient seulement d'Internet.</li>
+            <li>Penser qu'un utilisateur authentifié est automatiquement fiable.</li>
+          </ul>
+          <h3>Easy points to memorize</h3>
+          <p>Interne = accès direct ou indirect aux actifs; difficile à distinguer de l'activité normale.</p>
+          <h3>Strong exam points</h3>
+          <p>Contre-mesures: formation, moindre privilège, séparation des tâches, MFA, surveillance, logs protégés, sauvegardes.</p>
+          <h3>Mini example</h3>
+          <p>Un employé partage son mot de passe pour gagner du temps; un attaquant utilise ce compte pour accéder à des données sensibles.</p>
+          <h3>Quick recap</h3>
+          <p>Le contrôle interne est aussi important que la défense périmétrique.</p>
+        </div>
+      </details>
+
+      <details class="concept-block" data-search>
+        <summary><span>5. Attaques externes locales et Internet</span></summary>
+        <div class="concept-content">
+          <h3>Simple explanation</h3>
+          <p>Les attaques externes viennent d'entités sans lien avec l'organisation. Elles peuvent viser le réseau local ou Internet.</p>
+          <h3>Technical explanation</h3>
+          <p>Sur le réseau local, la couche liaison est un maillon faible: ARP, table CAM, commutateurs et DHCP peuvent être exploités. Sur Internet, les attaques DoS/DDoS saturent les ressources avec trafic volumineux ou paquets malveillants.</p>
+          <h3>Key definitions</h3>
+          <ul>
+            <li><strong>ARP:</strong> protocole mappant une adresse IP vers une adresse MAC.</li>
+            <li><strong>ARP spoofing:</strong> réponses ARP falsifiées pour insérer l'attaquant entre deux hôtes.</li>
+            <li><strong>MAC flooding:</strong> saturation de la table CAM avec de fausses adresses MAC pour forcer la diffusion.</li>
+            <li><strong>Port stealing:</strong> usurpation du port associé à l'adresse MAC de la victime.</li>
+            <li><strong>DHCP starvation:</strong> épuisement des adresses IP disponibles avec de fausses MAC.</li>
+            <li><strong>DHCP spoofing:</strong> faux serveur DHCP donnant une passerelle contrôlée par l'attaquant.</li>
+            <li><strong>DDoS:</strong> saturation distribuée via botnet de machines infectées.</li>
+            <li><strong>SYN flood:</strong> accumulation de connexions TCP semi-ouvertes.</li>
+          </ul>
+          <h3>Important formulas</h3>
+          <p><code>TCP normal = SYN -> SYN-ACK -> ACK</code></p>
+          <p><code>SYN flood = beaucoup de SYN avec IP source fausse -> attente ACK -> épuisement</code></p>
+          <h3>Common traps/mistakes</h3>
+          <ul>
+            <li>Penser qu'un switch empêche toujours l'écoute. Une table CAM saturée peut le faire agir comme un hub.</li>
+            <li>Confondre DHCP starvation et DHCP spoofing: l'un épuise, l'autre fournit de fausses configurations.</li>
+          </ul>
+          <h3>Easy points to memorize</h3>
+          <p>ARP ment sur MAC/IP; CAM flooding force la diffusion; DHCP starvation vide le pool; SYN flood bloque les demi-connexions.</p>
+          <h3>Strong exam points</h3>
+          <p>Chaque attaque exploite une hypothèse de confiance: ARP sans authentification, CAM de taille fixe, DHCP basé sur MAC, TCP avec file d'attente SYN_RCVD.</p>
+          <h3>Mini example</h3>
+          <p>Avec DHCP spoofing, la victime reçoit l'IP de l'attaquant comme passerelle par défaut; tout son trafic peut passer par lui.</p>
+          <h3>Quick recap</h3>
+          <p>Les attaques réseau exploitent souvent des protocoles conçus pour fonctionner vite, pas pour vérifier fortement l'identité.</p>
+        </div>
+      </details>
+
+      <details class="concept-block" data-search>
+        <summary><span>6. Vulnérabilités applicatives et malware</span></summary>
+        <div class="concept-content">
+          <h3>Simple explanation</h3>
+          <p>Beaucoup d'attaques réussissent parce que l'application fait confiance aux entrées utilisateur ou parce qu'un logiciel malveillant arrive à s'exécuter.</p>
+          <h3>Technical explanation</h3>
+          <p>Le cours cite le besoin d'identifier les vulnérabilités via audits, CWE Top 25 et OWASP Top 10. Les exemples incluent SQL injection, OS command injection, buffer overflow et logiciels malveillants.</p>
+          <h3>Key definitions</h3>
+          <ul>
+            <li><strong>SQL injection:</strong> entrée utilisateur interprétée comme partie d'une requête SQL.</li>
+            <li><strong>OS command injection:</strong> entrée utilisateur intégrée à une commande système.</li>
+            <li><strong>Buffer overflow:</strong> copie sans contrôle de taille, provoquant dépassement de pile ou de tas.</li>
+            <li><strong>XSS/CWE-79:</strong> neutralisation incorrecte d'éléments spéciaux pendant la génération d'une page web.</li>
+            <li><strong>Missing Authentication/CWE-306:</strong> fonction critique accessible sans authentification.</li>
+            <li><strong>Missing Authorization/CWE-862:</strong> action autorisée sans vérifier les droits.</li>
+            <li><strong>Hard-coded Credentials/CWE-798:</strong> identifiants codés en dur dans le logiciel.</li>
+            <li><strong>Missing Encryption/CWE-311:</strong> données sensibles non chiffrées.</li>
+            <li><strong>Virus:</strong> s'attache à un programme ou document hôte et s'exécute avec lui.</li>
+            <li><strong>Ver:</strong> autonome, se propage sur réseau vers systèmes vulnérables.</li>
+            <li><strong>Cheval de Troie:</strong> caché dans un logiciel attractif, ne se reproduit pas lui-même.</li>
+            <li><strong>Backdoor:</strong> mécanisme d'accès caché contournant les contrôles normaux.</li>
+            <li><strong>Spyware:</strong> collecte et transmet des données personnelles.</li>
+            <li><strong>Adware:</strong> affiche de la publicité et peut enregistrer navigation ou rediriger des requêtes.</li>
+          </ul>
+          <h3>Important formulas</h3>
+          <p><code>Injection = données utilisateur + concaténation non contrôlée + interpréteur sensible</code></p>
+          <p><code>Buffer overflow = taille entrée > taille tampon -> mémoire voisine écrasée</code></p>
+          <h3>Common traps/mistakes</h3>
+          <ul>
+            <li>Filtrer seulement les caractères visibles. La vraie défense SQL est la requête préparée et le moindre privilège.</li>
+            <li>Confondre virus et ver: le ver peut se propager seul via réseau.</li>
+          </ul>
+          <h3>Easy points to memorize</h3>
+          <p>SQL injection vise BD; command injection vise OS; buffer overflow vise mémoire; malware varie par exécution, propagation et effet. CWE/OWASP servent à prioriser les vulnérabilités à auditer.</p>
+          <h3>Strong exam points</h3>
+          <p>CWE prioritaires cités: CWE-89 SQL injection, CWE-78 OS command injection, CWE-120 classic buffer overflow, CWE-79 XSS, CWE-306 missing authentication, CWE-862 missing authorization, CWE-798 hard-coded credentials, CWE-311 missing encryption.</p>
+          <p>Exemples classiques: <code>' OR '1'='1</code>, <code>; rm -rf /</code>, <code>strcpy(buf,input)</code>, CVE Slammer/Sasser/Adobe Reader.</p>
+          <h3>Mini example</h3>
+          <p>Si <code>$ID = "1432' or '1'='1"</code>, la requête peut retourner tous les messages au lieu d'un seul.</p>
+          <h3>Quick recap</h3>
+          <p>Les audits cherchent les faiblesses avant que les attaquants ne les transforment en incidents.</p>
+        </div>
+      </details>
+    </section>
+
+    <section class="chapter" id="chapter3">
+      <div class="chapter-title">
+        <p class="eyebrow">Chapitre 3</p>
+        <h2>Cryptographie</h2>
+        <p>But: comprendre les mécanismes qui protègent confidentialité, intégrité, authentification et non-répudiation.</p>
+      </div>
+
+      <details class="concept-block" open data-search>
+        <summary><span>1. Rôle et objectifs de la cryptographie</span></summary>
+        <div class="concept-content">
+          <h3>Simple explanation</h3>
+          <p>La cryptographie transforme l'information pour que seuls les bons acteurs puissent la lire, vérifier qu'elle n'a pas changé et prouver qui l'a envoyée.</p>
+          <h3>Technical explanation</h3>
+          <p>Elle assure confidentialité, intégrité, authentification et non-répudiation. Historiquement: César, Vigenère, Enigma, puis rupture majeure en 1976 avec Diffie-Hellman et la cryptographie asymétrique.</p>
+          <h3>Key definitions</h3>
+          <ul>
+            <li><strong>Confidentialité:</strong> empêcher l'accès non autorisé.</li>
+            <li><strong>Intégrité:</strong> garantir que la donnée n'a pas été modifiée.</li>
+            <li><strong>Authentification:</strong> vérifier l'identité des participants.</li>
+            <li><strong>Non-répudiation:</strong> empêcher un utilisateur de nier une action.</li>
+          </ul>
+          <h3>Important formulas</h3>
+          <p><code>Crypto moderne = chiffrement + hachage + signature + certificats</code></p>
+          <h3>Common traps/mistakes</h3>
+          <ul>
+            <li>Penser que chiffrement = toute la cryptographie. Le hachage et les signatures sont tout aussi importants.</li>
+            <li>Dire que le hash chiffre un message. Un hash ne se déchiffre pas.</li>
+          </ul>
+          <h3>Easy points to memorize</h3>
+          <p>HTTPS, SSL/TLS, transactions bancaires, SSH, mots de passe, blockchain utilisent la cryptographie.</p>
+          <h3>Strong exam points</h3>
+          <p>1976 Diffie-Hellman marque la naissance de la cryptographie asymétrique moderne.</p>
+          <h3>Mini example</h3>
+          <p>Dans HTTPS, le navigateur vérifie le certificat, établit une clé et chiffre ensuite les échanges.</p>
+          <h3>Quick recap</h3>
+          <p>La cryptographie est la boîte à outils de confiance des communications numériques.</p>
+        </div>
+      </details>
+
+      <details class="concept-block" data-search>
+        <summary><span>2. Chiffrement symétrique</span></summary>
+        <div class="concept-content">
+          <h3>Simple explanation</h3>
+          <p>Une seule clé secrète sert à chiffrer et déchiffrer. C'est rapide, mais il faut partager la clé sans qu'elle soit volée.</p>
+          <h3>Technical explanation</h3>
+          <p>Le chiffrement symétrique est efficace pour de grandes quantités de données. Il inclut des exemples historiques comme César, Vigenère, Vernam/One-Time Pad avec XOR, et des algorithmes modernes comme DES, 3DES, AES.</p>
+          <h3>Key definitions</h3>
+          <ul>
+            <li><strong>Clé secrète partagée:</strong> même clé détenue par émetteur et récepteur.</li>
+            <li><strong>Chiffrement par bloc:</strong> traite des blocs de données, exemple AES.</li>
+            <li><strong>Chiffrement à flot:</strong> chiffre flux par flux, souvent bit/octet par bit/octet.</li>
+            <li><strong>AES:</strong> standard actuel en 128, 192 ou 256 bits.</li>
+            <li><strong>DES:</strong> ancien standard aujourd'hui obsolète.</li>
+          </ul>
+          <h3>Important formulas</h3>
+          <p><code>Message clair + clé secrète -> message chiffré -> même clé -> message clair</code></p>
+          <h3>Common traps/mistakes</h3>
+          <ul>
+            <li>Oublier le problème principal: distribution sécurisée de la clé.</li>
+            <li>Dire que DES est encore recommandé. Il est obsolète.</li>
+          </ul>
+          <h3>Easy points to memorize</h3>
+          <p>Symétrique = une clé, très rapide, grandes données, problème de partage.</p>
+          <h3>Strong exam points</h3>
+          <p>AES est le standard actuel; DES est obsolète; 3DES est une transition historique.</p>
+          <h3>Mini example</h3>
+          <p>Une session VPN peut utiliser un algorithme symétrique pour chiffrer rapidement tout le trafic après négociation de clé.</p>
+          <h3>Quick recap</h3>
+          <p>Le symétrique est le moteur rapide du chiffrement moderne.</p>
+        </div>
+      </details>
+
+      <details class="concept-block" data-search>
+        <summary><span>3. Chiffrement asymétrique</span></summary>
+        <div class="concept-content">
+          <h3>Simple explanation</h3>
+          <p>Deux clés: une publique que tout le monde peut connaître, une privée qui reste secrète. Ce que l'on chiffre avec la publique se déchiffre avec la privée.</p>
+          <h3>Technical explanation</h3>
+          <p>Le chiffrement asymétrique résout le problème de distribution de clé et permet la signature numérique, mais il est plus lent que le symétrique. Algorithmes: RSA, Diffie-Hellman pour échange de clé, ECC, DSA.</p>
+          <h3>Key definitions</h3>
+          <ul>
+            <li><strong>Clé publique:</strong> diffusée librement pour chiffrer ou vérifier.</li>
+            <li><strong>Clé privée:</strong> gardée secrète pour déchiffrer ou signer.</li>
+            <li><strong>Diffie-Hellman:</strong> mécanisme d'échange de clé.</li>
+            <li><strong>RSA:</strong> algorithme asymétrique historique de 1977.</li>
+            <li><strong>ECC:</strong> cryptographie à courbes elliptiques.</li>
+            <li><strong>DSA:</strong> algorithme de signature.</li>
+          </ul>
+          <h3>Important formulas</h3>
+          <p><code>Pratique réelle = asymétrique pour échanger la clé + symétrique pour chiffrer les données</code></p>
+          <h3>Common traps/mistakes</h3>
+          <ul>
+            <li>Utiliser l'asymétrique pour tout chiffrer: trop lent pour gros volumes.</li>
+            <li>Accepter une clé publique sans vérifier son identité: risque Man-in-the-Middle.</li>
+          </ul>
+          <h3>Easy points to memorize</h3>
+          <p>Asymétrique = paire de clés, distribution plus simple, signatures, plus lent.</p>
+          <h3>Strong exam points</h3>
+          <p>La solution au risque Man-in-the-Middle des clés publiques est le certificat et la PKI.</p>
+          <h3>Mini example</h3>
+          <p>Un serveur envoie sa clé publique dans un certificat; le client vérifie le certificat avant de faire confiance à la clé.</p>
+          <h3>Quick recap</h3>
+          <p>L'asymétrique crée la confiance initiale; le symétrique fait le gros du transport.</p>
+        </div>
+      </details>
+
+      <details class="concept-block" data-search>
+        <summary><span>4. Hachage, signature, certificats et PKI</span></summary>
+        <div class="concept-content">
+          <h3>Simple explanation</h3>
+          <p>Un hash est une empreinte. Une signature est une empreinte protégée par une clé privée. Un certificat dit: cette clé publique appartient bien à cette identité.</p>
+          <h3>Technical explanation</h3>
+          <p>Une fonction de hachage transforme une donnée de taille quelconque en empreinte fixe. Elle doit être facile à calculer, difficile à inverser et résistante aux collisions. La signature chiffre le hash avec la clé privée; le récepteur vérifie avec la clé publique. La PKI gère certificats, autorités de certification, révocations et politiques.</p>
+          <h3>Key definitions</h3>
+          <ul>
+            <li><strong>Hash:</strong> empreinte de taille fixe d'une donnée quelconque.</li>
+            <li><strong>Collision:</strong> deux entrées différentes produisent la même empreinte.</li>
+            <li><strong>Signature numérique:</strong> mécanisme d'authentification, intégrité et non-répudiation.</li>
+            <li><strong>Certificat numérique:</strong> lien entre identité, clé publique et signature d'une autorité de confiance.</li>
+            <li><strong>CA:</strong> autorité de certification qui vérifie l'identité et signe les certificats.</li>
+            <li><strong>PKI:</strong> infrastructure de gestion des clés, certificats, listes de révocation et politiques.</li>
+          </ul>
+          <h3>Important formulas</h3>
+          <p><code>Signature = Hash(message) chiffré avec clé privée</code></p>
+          <p><code>Vérification = recalculer hash + vérifier signature avec clé publique</code></p>
+          <h3>Common traps/mistakes</h3>
+          <ul>
+            <li>Stocker des mots de passe chiffrés au lieu de hachés avec méthode adaptée.</li>
+            <li>Confondre cadenas navigateur avec sécurité absolue: il indique surtout certificat valide et connexion chiffrée.</li>
+          </ul>
+          <h3>Easy points to memorize</h3>
+          <p>MD5 obsolète, SHA-1 affaibli, SHA-256 actuel.</p>
+          <h3>Strong exam points</h3>
+          <p>PKI répond à la question: comment savoir qu'une clé publique appartient à la bonne personne?</p>
+          <h3>Mini example</h3>
+          <p>Si un fichier téléchargé a un hash différent du hash publié, l'intégrité est compromise.</p>
+          <h3>Quick recap</h3>
+          <p>Hash prouve l'intégrité; signature prouve l'identité; certificat prouve l'appartenance de la clé; PKI organise la confiance.</p>
+        </div>
+      </details>
+    </section>
+
+    <section class="chapter" id="chapter4">
+      <div class="chapter-title">
+        <p class="eyebrow">Chapitre 4</p>
+        <h2>Sécurité des systèmes</h2>
+        <p>But: passer de la théorie aux contrôles concrets dans un système GNU/Linux et dans l'administration.</p>
+      </div>
+
+      <details class="concept-block" open data-search>
+        <summary><span>1. Contrôle d'accès et modèle AAA</span></summary>
+        <div class="concept-content">
+          <h3>Simple explanation</h3>
+          <p>Le contrôle d'accès répond à trois questions: qui es-tu, qu'as-tu le droit de faire, et que fais-tu réellement?</p>
+          <h3>Technical explanation</h3>
+          <p>Il administre l'accès aux ressources, contrôle les droits, identifie les utilisateurs autorisés ou non. Les étapes sont administration, identification, authentification, autorisation et traçabilité. Le modèle AAA résume authentification, autorisation, accounting.</p>
+          <h3>Key definitions</h3>
+          <ul>
+            <li><strong>Sujet:</strong> entité capable d'accéder à un objet: propriétaire, groupe, tout le monde.</li>
+            <li><strong>Objet:</strong> ressource contenant ou recevant des informations sensibles.</li>
+            <li><strong>Droit d'accès:</strong> lire, écrire, exécuter, supprimer, créer, rechercher.</li>
+            <li><strong>Authentification:</strong> vérification de l'identité.</li>
+            <li><strong>Autorisation:</strong> vérification des permissions.</li>
+            <li><strong>Accounting/traçabilité:</strong> suivi des activités et conservation dans des logs.</li>
+          </ul>
+          <h3>Important formulas</h3>
+          <p><code>AAA = Authentification + Autorisation + Accounting</code></p>
+          <h3>Common traps/mistakes</h3>
+          <ul>
+            <li>Confondre authentification et autorisation: être identifié ne donne pas tous les droits.</li>
+            <li>Oublier la traçabilité: sans logs, il est difficile de prouver les actions.</li>
+          </ul>
+          <h3>Easy points to memorize</h3>
+          <p>Sujet accède à objet via droits; AAA contrôle avant, pendant et après l'accès.</p>
+          <h3>Strong exam points</h3>
+          <p>Les logs doivent être protégés en lecture seule autant que possible pour soutenir la non-répudiation.</p>
+          <h3>Mini example</h3>
+          <p>Ali se connecte, demande <code>fichier.txt</code>, reçoit lecture seule, puis son accès est journalisé.</p>
+          <h3>Quick recap</h3>
+          <p>Le contrôle d'accès transforme la confiance en règles vérifiables.</p>
+        </div>
+      </details>
+
+      <details class="concept-block" data-search>
+        <summary><span>2. Catégories et implémentation des contrôles</span></summary>
+        <div class="concept-content">
+          <h3>Simple explanation</h3>
+          <p>On peut empêcher, détecter ou réparer. Et on peut agir par politiques, outils techniques ou barrières physiques.</p>
+          <h3>Technical explanation</h3>
+          <p>Les contrôles sont préventifs, détectifs ou correctifs. L'implémentation se divise en contrôles administratifs, logiques/techniques et physiques.</p>
+          <h3>Key definitions</h3>
+          <ul>
+            <li><strong>Préventif:</strong> stoppe une activité non autorisée avant qu'elle ne se produise.</li>
+            <li><strong>Détectif:</strong> découvre une activité non autorisée.</li>
+            <li><strong>Correctif:</strong> restaure l'état normal après incident.</li>
+            <li><strong>Administratif:</strong> politiques et procédures.</li>
+            <li><strong>Logique/technique:</strong> logiciels et matériels de gestion/protection d'accès.</li>
+            <li><strong>Physique:</strong> barrières évitant le contact direct avec les systèmes.</li>
+          </ul>
+          <h3>Important formulas</h3>
+          <p><code>Contrôle complet = prévenir + détecter + corriger</code></p>
+          <h3>Common traps/mistakes</h3>
+          <ul>
+            <li>Mettre seulement des contrôles préventifs et oublier la détection.</li>
+            <li>Installer un outil sans politique claire: la technique applique une règle, elle ne l'invente pas.</li>
+          </ul>
+          <h3>Easy points to memorize</h3>
+          <p>Préventif avant, détectif pendant/après, correctif après.</p>
+          <h3>Strong exam points</h3>
+          <p>Associer exemples: mot de passe fort = préventif; SIEM/logs = détectif; restauration sauvegarde = correctif.</p>
+          <h3>Mini example</h3>
+          <p>Un badge empêche l'entrée, une caméra détecte, une procédure d'incident rétablit l'accès normal.</p>
+          <h3>Quick recap</h3>
+          <p>Un contrôle isolé est fragile; une architecture de contrôles couvre tout le cycle.</p>
+        </div>
+      </details>
+
+      <details class="concept-block" data-search>
+        <summary><span>3. ACL, utilisateurs, groupes et permissions Linux</span></summary>
+        <div class="concept-content">
+          <h3>Simple explanation</h3>
+          <p>Linux décide qui peut lire, écrire ou exécuter grâce aux propriétaires, groupes, autres utilisateurs, permissions et ACL.</p>
+          <h3>Technical explanation</h3>
+          <p>Une ACL contient des règles autorisant ou refusant l'accès à un objet. Les règles de base sont interdiction par défaut et moindres privilèges. Les fichiers <code>/etc/passwd</code>, <code>/etc/shadow</code>, <code>/etc/group</code> et <code>/etc/gshadow</code> structurent comptes, mots de passe et groupes.</p>
+          <h3>Key definitions</h3>
+          <ul>
+            <li><strong>ACL système de fichiers:</strong> précise utilisateurs et privilèges sur fichiers/répertoires.</li>
+            <li><strong>ACL réseau:</strong> indique aux routeurs/commutateurs le trafic autorisé.</li>
+            <li><strong>/etc/shadow:</strong> lisible par super-utilisateur; contient les hachages des mots de passe et paramètres d'expiration.</li>
+            <li><strong>/etc/group:</strong> nom de groupe, mot de passe éventuel, GID, membres.</li>
+            <li><strong>/etc/gshadow:</strong> informations sensibles des groupes: mot de passe, administrateur, membres.</li>
+            <li><strong>UID/GID:</strong> identifiants numériques utilisateur/groupe.</li>
+          </ul>
+          <h3>Important formulas</h3>
+          <p><code>r = 4, w = 2, x = 1</code></p>
+          <p><code>chmod 751 = u:rwx, g:r-x, o:--x</code></p>
+          <p><code>rw-rw-r-- -> +x à tous -> rwxrwxr-x -> -w groupe -> rwxr-xr-x -> -r autres -> rwxr-x--x = 751</code></p>
+          <h3>Common traps/mistakes</h3>
+          <ul>
+            <li>Utiliser <code>usermod -G</code> sans <code>-a</code> et supprimer les anciens groupes secondaires.</li>
+            <li>Oublier que <code>chown</code> est réservé à root; <code>chgrp</code> peut être fait par le propriétaire s'il appartient au nouveau groupe.</li>
+            <li>Confondre <code>/etc/passwd</code> lisible par tous et <code>/etc/shadow</code> protégé.</li>
+          </ul>
+          <h3>Easy points to memorize</h3>
+          <p><code>u/g/o/a</code> pour utilisateur, groupe, autres, tous; <code>+ - =</code> pour ajouter, retirer, fixer.</p>
+          <h3>Strong exam points</h3>
+          <p>Commandes: <code>useradd</code>, <code>passwd</code>, <code>usermod</code>, <code>userdel</code>, <code>su</code>, <code>chage</code>, <code>groupadd</code>, <code>groupdel</code>, <code>groupmod</code>, <code>gpasswd</code>, <code>newgrp</code>, <code>chmod</code>, <code>chown</code>, <code>chgrp</code>, <code>getfacl</code>, <code>setfacl</code>.</p>
+          <h3>Mini example</h3>
+          <p><code>setfacl -m u:ali:rw fichier.txt</code> donne lecture et écriture à Ali. <code>getfacl fichier.txt</code> affiche les permissions détaillées.</p>
+          <h3>Quick recap</h3>
+          <p>Les permissions Linux sont le contrôle d'accès du cours rendu visible sous forme de commandes.</p>
+        </div>
+      </details>
+
+      <details class="concept-block" data-search>
+        <summary><span>4. Journalisation, audit et correctifs</span></summary>
+        <div class="concept-content">
+          <h3>Simple explanation</h3>
+          <p>Les journaux racontent ce qui s'est passé; l'audit vérifie si le système est faible; les correctifs ferment les failles connues.</p>
+          <h3>Technical explanation</h3>
+          <p>La journalisation enregistre connexions, modifications et activités. L'audit aide à détecter menaces, assurer conformité et mener des enquêtes. Les correctifs mettent à jour programmes et données associées pour corriger failles, bogues, performances ou convivialité.</p>
+          <h3>Key definitions</h3>
+          <ul>
+            <li><strong>Journaux système:</strong> connexions, modifications de configuration, accès aux fichiers OS.</li>
+            <li><strong>Journaux d'application:</strong> actions utilisateurs, changements de données, erreurs.</li>
+            <li><strong>Journaux réseau:</strong> connexions entrantes/sortantes, ports, transferts.</li>
+            <li><strong>Journaux d'accès:</strong> qui accède aux bases, fichiers et applications; quand et quoi.</li>
+            <li><strong>Correctif de sécurité:</strong> logiciel de mise à jour corrigeant une vulnérabilité ou un bogue.</li>
+            <li><strong>Sauvegarde et récupération:</strong> objectif annoncé du chapitre systèmes pour restaurer les données ou services après incident.</li>
+          </ul>
+          <h3>Important formulas</h3>
+          <p><code>Incident gérable = logs fiables + audit régulier + correctifs appliqués + sauvegardes restaurables</code></p>
+          <h3>Common traps/mistakes</h3>
+          <ul>
+            <li>Collecter des logs sans les surveiller.</li>
+            <li>Laisser les logs modifiables par les mêmes comptes qu'ils surveillent.</li>
+            <li>Reporter les correctifs de sécurité sans évaluer le risque d'exploitation.</li>
+          </ul>
+          <h3>Easy points to memorize</h3>
+          <p>Logs pour enregistrer, surveillance pour analyser, audit pour évaluer, patch pour corriger.</p>
+          <h3>Strong exam points</h3>
+          <p>La journalisation soutient traçabilité, détection, enquête et non-répudiation.</p>
+          <h3>Mini example</h3>
+          <p>Une application e-commerce journalise modification d'adresse client et ajout de méthode de paiement pour détecter une fraude.</p>
+          <h3>Quick recap</h3>
+          <p>Sans traces fiables, la sécurité devient une opinion; avec traces et correctifs, elle devient pilotable.</p>
+        </div>
+      </details>
+    </section>
+
+    <section class="chapter" id="chapter5">
+      <div class="chapter-title">
+        <p class="eyebrow">Chapitre 5</p>
+        <h2>Sécurité des réseaux</h2>
+        <p>But: comprendre les attaques de couche réseau et les dispositifs de protection comme pare-feu et VPN.</p>
+      </div>
+
+      <details class="concept-block" open data-search>
+        <summary><span>1. Typologie des attaques réseau</span></summary>
+        <div class="concept-content">
+          <h3>Simple explanation</h3>
+          <p>Un réseau peut être écouté, modifié, saturé ou manipulé à plusieurs couches: liaison, réseau, transport et application.</p>
+          <h3>Technical explanation</h3>
+          <p>Le rappel du cours associe interception à confidentialité, interruption à disponibilité, injection à intégrité, modification à confidentialité/intégrité et fabrication à authenticité. Les attaques passives collectent des informations; les actives modifient ou injectent.</p>
+          <h3>Key definitions</h3>
+          <ul>
+            <li><strong>Écoute réseau:</strong> capture de trafic pour récupérer IP, architecture, noeuds, authentification ou secrets.</li>
+            <li><strong>Rejeu:</strong> ré-envoi d'anciennes données.</li>
+            <li><strong>Fabrication/mascarade:</strong> injection de données avec adresse source légitime.</li>
+            <li><strong>Wireshark:</strong> exemple d'outil d'analyse de trafic.</li>
+          </ul>
+          <h3>Important formulas</h3>
+          <p><code>Liaison: CAM/MAC/ARP | Transport: SYN flood | Application: DHCP starvation/faux DHCP</code></p>
+          <h3>Common traps/mistakes</h3>
+          <ul>
+            <li>Étudier les attaques réseau sans les relier aux propriétés visées.</li>
+            <li>Oublier que les attaques passives peuvent révéler l'architecture sans modifier les données.</li>
+          </ul>
+          <h3>Easy points to memorize</h3>
+          <p>Passif écoute; actif modifie, injecte, rejoue, fabrique ou supprime.</p>
+          <h3>Strong exam points</h3>
+          <p>La couche de l'attaque aide à proposer la parade: 802.1X pour accès réseau, filtrage TCP pour SYN flood, ACL/pare-feu pour trafic.</p>
+          <h3>Mini example</h3>
+          <p>Un attaquant capture des mots de passe en clair avec un sniffer: attaque passive visant confidentialité.</p>
+          <h3>Quick recap</h3>
+          <p>Une bonne réponse réseau dit: couche, vulnérabilité, attaque, risque, parade.</p>
+        </div>
+      </details>
+
+      <details class="concept-block" data-search>
+        <summary><span>2. Ethernet, CAM, MAC spoofing, ARP, TCP et DHCP</span></summary>
+        <div class="concept-content">
+          <h3>Simple explanation</h3>
+          <p>Les protocoles réseau font confiance à certaines informations. Un attaquant abuse de cette confiance: fausses MAC, faux ARP, fausses IP, faux DHCP, faux SYN.</p>
+          <h3>Technical explanation</h3>
+          <p>Les hubs diffusent les trames; les commutateurs utilisent la table CAM. Si la destination n'est pas connue, la trame est diffusée. CAM flooding inonde avec de fausses trames. MAC spoofing force une nouvelle association MAC/port. ARP spoofing exploite le fait que n'importe qui peut prétendre posséder une IP. SYN flooding sature les connexions semi-ouvertes. DHCP starvation réserve toutes les IP disponibles avec des MAC falsifiées.</p>
+          <h3>Key definitions</h3>
+          <ul>
+            <li><strong>CAM:</strong> table associant adresse MAC et port du commutateur.</li>
+            <li><strong>MAC flooding:</strong> fausses trames -> table CAM saturée -> switch se comporte comme hub.</li>
+            <li><strong>MAC spoofing:</strong> utilisation d'une adresse MAC source usurpée sur un autre port.</li>
+            <li><strong>Gratuitous ARP Reply:</strong> réponse ARP non sollicitée pouvant annoncer une fausse association IP/MAC.</li>
+            <li><strong>SYN_RCVD:</strong> état d'attente après réponse SYN-ACK, typiquement limité.</li>
+            <li><strong>DHCP Discover/Request:</strong> messages utilisés pour obtenir une configuration IP.</li>
+          </ul>
+          <h3>Important formulas</h3>
+          <p><code>CAM inconnue -> diffusion | CAM saturée -> diffusion massive</code></p>
+          <p><code>DHCP starvation = Discover/Request répétés avec MAC spoofées -> pool vide</code></p>
+          <h3>Common traps/mistakes</h3>
+          <ul>
+            <li>Dire que MAC spoofing et CAM flooding sont identiques. Le flooding sature; le spoofing usurpe une identité MAC.</li>
+            <li>Oublier les parades du SYN flood: SYN cache, SYN cookies, filtrage/analyse TCP.</li>
+            <li>Confondre DHCP avec couche liaison: le cours le place dans les exemples applicatifs, même s'il fournit de la configuration réseau.</li>
+          </ul>
+          <h3>Easy points to memorize</h3>
+          <p>CAM: mémoire du switch. ARP: IP vers MAC. TCP: SYN/SYN-ACK/ACK. DHCP: donne IP, passerelle et paramètres.</p>
+          <h3>Strong exam points</h3>
+          <p>DHCP starvation contre-mesures: limiter le nombre d'adresses MAC par port et authentification 802.1X.</p>
+          <h3>Mini example</h3>
+          <p>En ARP spoofing, la victime croit que la MAC de l'attaquant est celle de la passerelle; l'attaquant devient Man-in-the-Middle.</p>
+          <h3>Quick recap</h3>
+          <p>Les attaques réseau classiques exploitent tables, caches et états temporaires.</p>
+        </div>
+      </details>
+
+      <details class="concept-block" data-search>
+        <summary><span>3. Pare-feu</span></summary>
+        <div class="concept-content">
+          <h3>Simple explanation</h3>
+          <p>Un pare-feu est un point de contrôle entre réseau interne et monde extérieur. Il décide ce qui passe et ce qui doit être bloqué.</p>
+          <h3>Technical explanation</h3>
+          <p>Le pare-feu peut être logiciel ou matériel. Il assure contrôle des connexions sortantes, sécurité contre intrusions externes et vigilance par surveillance/traçage du trafic. Il peut intervenir à plusieurs niveaux OSI: filtrage de paquets, filtrage avec état, proxy, niveau réseau, niveau applicatif, pare-feu des applications.</p>
+          <h3>Key definitions</h3>
+          <ul>
+            <li><strong>Filtrage de paquets:</strong> décision selon IP, ports, protocoles.</li>
+            <li><strong>Stateful firewall:</strong> tient compte de l'état de connexion.</li>
+            <li><strong>Proxy:</strong> serveur intermédiaire au niveau applicatif.</li>
+            <li><strong>Domaine interne:</strong> réseau à protéger.</li>
+            <li><strong>Réseau externe:</strong> Internet ou réseau non sécurisé.</li>
+          </ul>
+          <h3>Important formulas</h3>
+          <p><code>Pare-feu = point de passage obligatoire + politique de sécurité + journalisation</code></p>
+          <h3>Common traps/mistakes</h3>
+          <ul>
+            <li>Croire qu'un pare-feu protège contre tout. Il ne protège pas le trafic qui ne passe pas par lui, ni les utilisateurs internes selon leurs droits, ni toutes les menaces imprévues.</li>
+            <li>Penser qu'un pare-feu remplace antivirus, mises à jour ou formation.</li>
+          </ul>
+          <h3>Easy points to memorize</h3>
+          <p>Peut faire: guichet sécurité, contrôle d'accès, journaux, défense en profondeur. Ne peut pas: tout protéger gratuitement et automatiquement.</p>
+          <h3>Strong exam points</h3>
+          <p>Exemples du cours: ASA 5505 Cisco, FortiGate 900 Fortinet, SRX 100 Juniper; iptables pour niveau réseau; inetd/xinetd pour applicatif.</p>
+          <h3>Mini example</h3>
+          <p>Une règle autorise HTTPS sortant vers Internet mais bloque les connexions entrantes non sollicitées vers le réseau interne.</p>
+          <h3>Quick recap</h3>
+          <p>Le pare-feu est une barrière intelligente, mais seulement pour le trafic qui le traverse.</p>
+        </div>
+      </details>
+
+      <details class="concept-block" data-search>
+        <summary><span>4. VPN</span></summary>
+        <div class="concept-content">
+          <h3>Simple explanation</h3>
+          <p>Un VPN crée un tunnel sécurisé dans un réseau public pour donner l'impression que des machines distantes partagent un réseau privé.</p>
+          <h3>Technical explanation</h3>
+          <p>Un VPN transporte du trafic privé sur un réseau public grâce au chiffrement et au tunneling. Il vise confidentialité, intégrité et authentification. Le fonctionnement repose sur encapsulation, transmission et désencapsulation. Protocoles cités: GRE, L2TP, IPSec.</p>
+          <h3>Key definitions</h3>
+          <ul>
+            <li><strong>Tunneling:</strong> extension virtuelle d'un réseau privé à travers un réseau public.</li>
+            <li><strong>Caractère privé:</strong> obtenu par chiffrement des données.</li>
+            <li><strong>Remote Access VPN:</strong> utilisateur individuel vers réseau d'entreprise.</li>
+            <li><strong>Site-à-site:</strong> relie deux réseaux; intranet VPN entre sites d'une même entreprise, extranet VPN avec partenaire.</li>
+          </ul>
+          <h3>Important formulas</h3>
+          <p><code>VPN = authentification + chiffrement + tunneling</code></p>
+          <h3>Common traps/mistakes</h3>
+          <ul>
+            <li>Dire qu'un VPN rend anonyme en toute situation. Le cours insiste surtout sur le tunnel sécurisé et l'accès distant.</li>
+            <li>Oublier les limites: ralentissement possible, dépendance au serveur VPN, configuration complexe.</li>
+          </ul>
+          <h3>Easy points to memorize</h3>
+          <p>Virtuel par tunneling; privé par cryptage.</p>
+          <h3>Strong exam points</h3>
+          <p>Avantages: communications sécurisées, IP masquée, télétravail sécurisé, protection sur Wi-Fi public. Inconvénients: lenteur, dépendance serveur, complexité.</p>
+          <h3>Mini example</h3>
+          <p>Un employé chez lui utilise un VPN d'accès distant pour accéder aux ressources internes de l'entreprise.</p>
+          <h3>Quick recap</h3>
+          <p>Le VPN transporte un réseau privé dans Internet sans exposer directement les données.</p>
+        </div>
+      </details>
+
+      <details class="concept-block" data-search>
+        <summary><span>5. Points annoncés dans le plan: protocoles sécurisés, IDS/IPS et Wi-Fi</span></summary>
+        <div class="concept-content">
+          <h3>Simple explanation</h3>
+          <p>Le plan du chapitre réseau annonce aussi les protocoles sécurisés, la détection/prévention d'intrusion et la sécurité Wi-Fi. Même si l'extrait fourni développe surtout pare-feu et VPN, ces thèmes se connectent directement aux mêmes objectifs.</p>
+          <h3>Technical explanation</h3>
+          <p>Les protocoles sécurisés protègent les échanges; les systèmes IDS/IPS surveillent ou bloquent les comportements suspects; la sécurité Wi-Fi protège l'accès radio, qui est plus exposé qu'un câble physique.</p>
+          <h3>Key definitions</h3>
+          <ul>
+            <li><strong>Protocole sécurisé:</strong> protocole ajoutant chiffrement, authentification ou intégrité à une communication.</li>
+            <li><strong>IDS:</strong> système de détection d'intrusion, signale les activités suspectes.</li>
+            <li><strong>IPS:</strong> système de prévention d'intrusion, peut bloquer automatiquement une activité suspecte.</li>
+            <li><strong>Sécurité Wi-Fi:</strong> contrôle l'accès au réseau sans fil et protège les communications radio.</li>
+          </ul>
+          <h3>Important formulas</h3>
+          <p><code>IDS = détecter | IPS = détecter + bloquer</code></p>
+          <h3>Common traps/mistakes</h3>
+          <ul>
+            <li>Confondre pare-feu et IDS: le pare-feu applique une politique de passage; l'IDS cherche des signes d'intrusion.</li>
+            <li>Penser que le Wi-Fi se protège seulement par un mot de passe; il faut aussi gérer authentification, chiffrement et segmentation.</li>
+          </ul>
+          <h3>Easy points to memorize</h3>
+          <p>Protocoles sécurisés protègent le canal; IDS/IPS surveillent; Wi-Fi protège l'accès radio.</p>
+          <h3>Strong exam points</h3>
+          <p>Relie ces thèmes à DIC: protocoles sécurisés pour confidentialité/intégrité, IDS/IPS pour détection, Wi-Fi pour contrôle d'accès.</p>
+          <h3>Mini example</h3>
+          <p>Un IPS peut bloquer un flux ressemblant à un SYN flood; une politique Wi-Fi peut isoler les invités du réseau interne.</p>
+          <h3>Quick recap</h3>
+          <p>Ces points complètent pare-feu et VPN dans une défense réseau en profondeur.</p>
+        </div>
+      </details>
+    </section>
+
+    <section class="chapter" id="chapter6">
+      <div class="chapter-title">
+        <p class="eyebrow">Chapitre 6</p>
+        <h2>Sécurité des bases de données et sécurité web</h2>
+        <p>But: protéger les données contre accès non autorisé, fuite, modification malveillante, perte et injection SQL.</p>
+      </div>
+
+      <details class="concept-block" open data-search>
+        <summary><span>1. Contrôle d'accès et privilèges SQL</span></summary>
+        <div class="concept-content">
+          <h3>Simple explanation</h3>
+          <p>Chaque utilisateur de base de données doit recevoir uniquement les droits utiles à son rôle, jamais plus.</p>
+          <h3>Technical explanation</h3>
+          <p>La sécurité BD protège contre accès non autorisés, fuites, modifications malveillantes et pertes. Le principe est de limiter l'accès aux utilisateurs autorisés selon leurs rôles, avec authentification, autorisation et moindre privilège.</p>
+          <h3>Key definitions</h3>
+          <ul>
+            <li><strong>GRANT:</strong> accorde un privilège.</li>
+            <li><strong>REVOKE:</strong> retire un privilège.</li>
+            <li><strong>WITH GRANT OPTION:</strong> autorise un utilisateur à déléguer le privilège.</li>
+            <li><strong>Rôle:</strong> groupe logique de privilèges attribuable à plusieurs utilisateurs.</li>
+          </ul>
+          <h3>Important formulas</h3>
+          <p><code>GRANT SELECT, INSERT ON employees TO user1;</code></p>
+          <p><code>GRANT SELECT ON clients TO user1 WITH GRANT OPTION;</code></p>
+          <p><code>CREATE ROLE analyste; GRANT SELECT ON ventes TO analyste; GRANT analyste TO user2;</code></p>
+          <h3>Common traps/mistakes</h3>
+          <ul>
+            <li>Donner <code>CREATE TABLE</code> ou <code>DELETE</code> sans besoin réel.</li>
+            <li>Attribuer des droits directement à chaque utilisateur au lieu d'utiliser des rôles.</li>
+            <li>Oublier l'effet de délégation avec <code>WITH GRANT OPTION</code>.</li>
+          </ul>
+          <h3>Easy points to memorize</h3>
+          <p>Accorder par propriétaire, administrateur ou utilisateur autorisé à déléguer.</p>
+          <h3>Strong exam points</h3>
+          <p>Principe du moindre privilège: <code>GRANT SELECT ON clients TO user1;</code> est plus sûr que donner tous les droits.</p>
+          <h3>Mini example</h3>
+          <p>Un analyste qui produit des rapports a besoin de <code>SELECT</code>, pas de <code>DELETE</code>.</p>
+          <h3>Quick recap</h3>
+          <p>Les privilèges BD sont des ACL appliquées aux objets SQL.</p>
+        </div>
+      </details>
+
+      <details class="concept-block" data-search>
+        <summary><span>2. Révocation et dépendances</span></summary>
+        <div class="concept-content">
+          <h3>Simple explanation</h3>
+          <p>Retirer un droit est aussi important que l'accorder. Un droit inutile est une porte ouverte.</p>
+          <h3>Technical explanation</h3>
+          <p>Un privilège peut être retiré par celui qui l'a accordé ou par un administrateur. Les règles incluent révocation immédiate, cascade, révocation partielle, révocation de rôles et gestion des dépendances.</p>
+          <h3>Key definitions</h3>
+          <ul>
+            <li><strong>Révocation immédiate:</strong> supprimer un privilège dès qu'il n'est plus nécessaire.</li>
+            <li><strong>Révocation en cascade:</strong> retirer les privilèges dérivés d'une délégation.</li>
+            <li><strong>Révocation partielle:</strong> retirer un seul droit sans toucher aux autres.</li>
+            <li><strong>Dépendance:</strong> droit nécessaire au fonctionnement d'une application ou procédure.</li>
+          </ul>
+          <h3>Important formulas</h3>
+          <p><code>REVOKE DELETE ON clients FROM user1;</code></p>
+          <p><code>REVOKE analyste FROM user2;</code></p>
+          <h3>Common traps/mistakes</h3>
+          <ul>
+            <li>Retirer un rôle sans vérifier qu'une application ne dépend pas de ce droit.</li>
+            <li>Oublier que si user1 a transmis un droit à user2, retirer à user1 peut retirer aussi à user2.</li>
+          </ul>
+          <h3>Easy points to memorize</h3>
+          <p>Accorder minimum; retirer dès que fini; vérifier impact avant suppression.</p>
+          <h3>Strong exam points</h3>
+          <p>Admin -> user1 avec délégation; user1 -> user2; si on retire à user1, user2 perd aussi le droit dans une logique de cascade.</p>
+          <h3>Mini example</h3>
+          <p>Un stagiaire termine sa mission: ses rôles doivent être révoqués immédiatement.</p>
+          <h3>Quick recap</h3>
+          <p>La révocation empêche l'accumulation silencieuse de privilèges.</p>
+        </div>
+      </details>
+
+      <details class="concept-block" data-search>
+        <summary><span>3. Connexions sécurisées, authentification, logs</span></summary>
+        <div class="concept-content">
+          <h3>Simple explanation</h3>
+          <p>La base de données ne doit pas seulement être protégée à l'intérieur; les échanges entre client et serveur doivent aussi être protégés.</p>
+          <h3>Technical explanation</h3>
+          <p>La sécurisation des connexions évite interception, usurpation d'identité et attaques réseau. Solutions: SSL/TLS pour chiffrement, authentification sécurisée, journalisation et surveillance. TLS succède à SSL et apporte cryptage, authentification et intégrité.</p>
+          <h3>Key definitions</h3>
+          <ul>
+            <li><strong>SSL/TLS:</strong> protocoles de chiffrement des données transmises; TLS est moderne et plus sécurisé.</li>
+            <li><strong>MFA:</strong> authentification multi-facteurs.</li>
+            <li><strong>Certificat numérique:</strong> preuve d'identité d'un serveur ou utilisateur.</li>
+            <li><strong>Journaux de connexion:</strong> tentatives, identifiant utilisateur, adresse IP.</li>
+            <li><strong>Journaux des requêtes:</strong> requêtes SQL exécutées et modifications de données.</li>
+            <li><strong>Journaux d'erreurs:</strong> erreurs système, configuration, pannes.</li>
+          </ul>
+          <h3>Important formulas</h3>
+          <p><code>Connexion BD sûre = TLS + authentification forte + logs + surveillance</code></p>
+          <h3>Common traps/mistakes</h3>
+          <ul>
+            <li>Protéger les droits SQL mais laisser la connexion en clair.</li>
+            <li>Conserver des logs sans analyse en temps réel.</li>
+          </ul>
+          <h3>Easy points to memorize</h3>
+          <p>TLS protège en transit; MFA renforce identité; logs détectent et tracent.</p>
+          <h3>Strong exam points</h3>
+          <p>SSL/TLS offrent cryptage, authentification et intégrité. TLS est le successeur sécurisé de SSL.</p>
+          <h3>Mini example</h3>
+          <p>Une tentative de connexion admin depuis une IP inconnue doit apparaître dans les journaux de connexion et déclencher une alerte.</p>
+          <h3>Quick recap</h3>
+          <p>La sécurité BD est à la fois logique, réseau et opérationnelle.</p>
+        </div>
+      </details>
+
+      <details class="concept-block" data-search>
+        <summary><span>4. Injection SQL: détection et prévention</span></summary>
+        <div class="concept-content">
+          <h3>Simple explanation</h3>
+          <p>L'injection SQL arrive quand une application laisse un utilisateur glisser du code SQL dans une entrée censée être une donnée.</p>
+          <h3>Technical explanation</h3>
+          <p>Une injection SQL permet à un attaquant d'exécuter du code SQL malveillant et d'obtenir un accès non autorisé à des données sensibles. L'exemple du cours montre <code>password = '' OR '1'='1'</code>, qui rend une condition vraie et peut donner accès sans mot de passe.</p>
+          <h3>Key definitions</h3>
+          <ul>
+            <li><strong>Entrée non validée:</strong> donnée utilisateur acceptée sans contrôle de type, format ou caractères.</li>
+            <li><strong>Requête préparée:</strong> sépare le code SQL des paramètres.</li>
+            <li><strong>Validation des entrées:</strong> filtre caractères spéciaux et vérifie types comme email ou entier.</li>
+          </ul>
+          <h3>Important formulas</h3>
+          <p><code>SELECT * FROM users WHERE username = 'admin' AND password = '' OR '1'='1';</code></p>
+          <p><code>$stmt = $pdo->prepare("SELECT * FROM users WHERE username = ?");</code></p>
+          <p><code>$stmt->execute([$username]);</code></p>
+          <h3>Common traps/mistakes</h3>
+          <ul>
+            <li>Se contenter de supprimer les apostrophes au lieu d'utiliser des paramètres.</li>
+            <li>Afficher les messages d'erreur SQL détaillés à l'utilisateur.</li>
+            <li>Donner trop de privilèges au compte applicatif.</li>
+          </ul>
+          <h3>Easy points to memorize</h3>
+          <p>Prévention: requêtes préparées, validation des entrées, privilèges limités, messages d'erreur contrôlés, logs.</p>
+          <h3>Strong exam points</h3>
+          <p>La requête préparée est le point le plus important: elle empêche l'entrée d'être interprétée comme structure SQL.</p>
+          <h3>Mini example</h3>
+          <p>Si l'entrée attendue est un entier d'identifiant, convertir en entier empêche <code>1432' OR '1'='1</code> de devenir une condition SQL.</p>
+          <h3>Quick recap</h3>
+          <p>Injection SQL = mélange dangereux entre données et code; requête préparée = séparation nette.</p>
+        </div>
+      </details>
+
+      <details class="concept-block" data-search>
+        <summary><span>5. Points annoncés dans le plan: chiffrement des données et sauvegardes</span></summary>
+        <div class="concept-content">
+          <h3>Simple explanation</h3>
+          <p>Le plan du chapitre annonce aussi le chiffrement des données sensibles, les sauvegardes sécurisées et la restauration. Ces éléments complètent les privilèges, TLS et la protection contre injection SQL.</p>
+          <h3>Technical explanation</h3>
+          <p>Le chiffrement protège les données même si un stockage est exposé. Les sauvegardes sécurisées permettent de restaurer après perte, erreur, ransomware ou sabotage. La restauration doit être testée, sinon la sauvegarde reste théorique.</p>
+          <h3>Key definitions</h3>
+          <ul>
+            <li><strong>Données sensibles:</strong> données dont la fuite, modification ou perte cause un dommage.</li>
+            <li><strong>Chiffrement au repos:</strong> protection des données stockées.</li>
+            <li><strong>Sauvegarde sécurisée:</strong> copie protégée contre accès non autorisé, altération et suppression.</li>
+            <li><strong>Restauration:</strong> retour contrôlé des données ou services à partir d'une sauvegarde.</li>
+          </ul>
+          <h3>Important formulas</h3>
+          <p><code>Résilience BD = sauvegarde protégée + restauration testée + logs + moindre privilège</code></p>
+          <h3>Common traps/mistakes</h3>
+          <ul>
+            <li>Avoir des sauvegardes mais ne jamais tester la restauration.</li>
+            <li>Stocker les sauvegardes avec les mêmes droits que la base principale.</li>
+            <li>Chiffrer les connexions mais laisser les exports de données en clair.</li>
+          </ul>
+          <h3>Easy points to memorize</h3>
+          <p>TLS protège en transit; chiffrement au repos protège le stockage; sauvegarde/restauration protègent la disponibilité.</p>
+          <h3>Strong exam points</h3>
+          <p>Face à un ransomware, la sauvegarde sécurisée et isolée est une contre-mesure de récupération essentielle.</p>
+          <h3>Mini example</h3>
+          <p>Une base clients chiffrée au repos limite l'exploitation d'un disque volé; une sauvegarde hors ligne permet de restaurer après suppression malveillante.</p>
+          <h3>Quick recap</h3>
+          <p>La sécurité BD ne s'arrête pas à l'accès: elle protège aussi stockage, copies et reprise.</p>
+        </div>
+      </details>
+    </section>
+
+    <section class="band" id="revision">
+      <div class="section-heading">
+        <p class="eyebrow">Révision structurée</p>
+        <h2>Stratégie de révision</h2>
+        <p>Utilise ce plan pour transformer le contenu en maîtrise active.</p>
+      </div>
+
+      <div class="strategy-grid">
+        <article data-search>
+          <h3>Session 1 - Vocabulaire</h3>
+          <p>Revoir DIC, objectifs étendus, actif, vulnérabilité, menace, attaque, risque, contre-mesure. Faire 10 exemples de classification.</p>
+        </article>
+        <article data-search>
+          <h3>Session 2 - Attaques</h3>
+          <p>Faire une table: attaque, propriété visée, couche, vulnérabilité exploitée, effet, parade.</p>
+        </article>
+        <article data-search>
+          <h3>Session 3 - Crypto</h3>
+          <p>Comparer symétrique/asymétrique/hash/signature/certificat/PKI. Expliquer HTTPS en 5 phrases.</p>
+        </article>
+        <article data-search>
+          <h3>Session 4 - Systèmes</h3>
+          <p>S'entraîner sur <code>chmod</code>, <code>useradd</code>, <code>usermod</code>, <code>chage</code>, <code>getfacl</code>, <code>setfacl</code>.</p>
+        </article>
+        <article data-search>
+          <h3>Session 5 - Réseau</h3>
+          <p>Dessiner ARP spoofing, CAM flooding, SYN flood, DHCP starvation et VPN tunnel sans regarder le cours.</p>
+        </article>
+        <article data-search>
+          <h3>Session 6 - BD/Web</h3>
+          <p>Écrire des exemples <code>GRANT</code>, <code>REVOKE</code>, requête préparée, puis expliquer pourquoi chacun réduit un risque.</p>
+        </article>
+      </div>
+
+      <div class="cheat-sheet" data-search>
+        <h3>Cheat sheet rapide</h3>
+        <div class="cheat-grid">
+          <p><strong>DIC:</strong> disponibilité, intégrité, confidentialité.</p>
+          <p><strong>Risque:</strong> probabilité x gravité.</p>
+          <p><strong>AAA:</strong> authentification, autorisation, accounting.</p>
+          <p><strong>chmod:</strong> r=4, w=2, x=1.</p>
+          <p><strong>TCP:</strong> SYN, SYN-ACK, ACK.</p>
+          <p><strong>SQL:</strong> requêtes préparées, validation, moindre privilège.</p>
+          <p><strong>Crypto:</strong> symétrique rapide, asymétrique échange, hash intégrité, signature identité, PKI confiance.</p>
+          <p><strong>Pare-feu:</strong> contrôle, sécurité, vigilance; ne protège que le trafic qui passe par lui.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="band" id="tests">
+      <div class="section-heading">
+        <p class="eyebrow">Interactive study</p>
+        <h2>Self-test questions</h2>
+        <p>Réponds mentalement, puis révèle la correction.</p>
+      </div>
+
+      <div class="quiz-list">
+        <details class="quiz-card" data-search>
+          <summary>1. Quelle différence entre menace, vulnérabilité et attaque?</summary>
+          <p>La vulnérabilité est la faiblesse, la menace est le potentiel qui peut l'exploiter, l'attaque est l'action concrète non autorisée.</p>
+        </details>
+        <details class="quiz-card" data-search>
+          <summary>2. Pourquoi les attaques passives sont-elles difficiles à détecter?</summary>
+          <p>Elles n'altèrent pas les données ni les ressources. Elles observent, lisent ou analysent. Le traitement repose surtout sur la prévention.</p>
+        </details>
+        <details class="quiz-card" data-search>
+          <summary>3. Quelle attaque vise l'authenticité?</summary>
+          <p>La fabrication, parce qu'un intrus insère un faux objet ou se fait passer pour une entité légitime.</p>
+        </details>
+        <details class="quiz-card" data-search>
+          <summary>4. Pourquoi combine-t-on cryptographie asymétrique et symétrique?</summary>
+          <p>L'asymétrique résout l'échange de clé mais est lent; le symétrique chiffre rapidement les grandes quantités de données.</p>
+        </details>
+        <details class="quiz-card" data-search>
+          <summary>5. Quelle différence entre hash et chiffrement?</summary>
+          <p>Le chiffrement est réversible avec une clé; le hash est une empreinte à sens unique utilisée pour intégrité, mots de passe et signature.</p>
+        </details>
+        <details class="quiz-card" data-search>
+          <summary>6. Que signifie chmod 751?</summary>
+          <p>Utilisateur: lecture, écriture, exécution; groupe: lecture, exécution; autres: exécution seulement.</p>
+        </details>
+        <details class="quiz-card" data-search>
+          <summary>7. Pourquoi ARP spoofing permet-il un Man-in-the-Middle?</summary>
+          <p>ARP n'authentifie pas les réponses. L'attaquant peut associer son adresse MAC à l'IP d'une autre machine ou passerelle.</p>
+        </details>
+        <details class="quiz-card" data-search>
+          <summary>8. Quelle différence entre DHCP starvation et DHCP spoofing?</summary>
+          <p>Starvation épuise le pool d'adresses IP; spoofing fournit une fausse configuration, souvent une passerelle contrôlée par l'attaquant.</p>
+        </details>
+        <details class="quiz-card" data-search>
+          <summary>9. Que ne peut pas faire un pare-feu?</summary>
+          <p>Il ne protège pas contre le trafic qui ne passe pas par lui, les utilisateurs internes selon leurs droits, tous les virus ou les menaces hors politique.</p>
+        </details>
+        <details class="quiz-card" data-search>
+          <summary>10. Quelle est la meilleure défense de base contre SQL injection?</summary>
+          <p>Les requêtes préparées avec paramètres, complétées par validation, moindre privilège, erreurs contrôlées et journalisation.</p>
+        </details>
+      </div>
+    </section>
+
+    <section class="band flashcards-section">
+      <div class="section-heading">
+        <p class="eyebrow">Flashcards</p>
+        <h2>Key facts à retourner</h2>
+      </div>
+      <div class="flashcards">
+        <button class="flashcard" data-answer="Disponibilité, intégrité, confidentialité.">Que signifie DIC?</button>
+        <button class="flashcard" data-answer="Authentification, autorisation, accounting/traçabilité.">Que signifie AAA?</button>
+        <button class="flashcard" data-answer="Tout ce qui n'est pas autorisé explicitement est interdit.">Interdiction par défaut?</button>
+        <button class="flashcard" data-answer="Autoriser uniquement ce qui est nécessaire à la tâche.">Moindre privilège?</button>
+        <button class="flashcard" data-answer="Un certificat lie identité, clé publique et signature d'une autorité de confiance.">Rôle d'un certificat?</button>
+        <button class="flashcard" data-answer="Hash du message chiffré avec la clé privée, vérifié avec la clé publique.">Principe de signature numérique?</button>
+        <button class="flashcard" data-answer="Le switch diffuse les trames inconnues vers tous les ports.">Effet CAM flooding?</button>
+        <button class="flashcard" data-answer="SYN -> SYN-ACK -> ACK.">Ouverture TCP?</button>
+        <button class="flashcard" data-answer="Réserver toutes les adresses IP disponibles avec de fausses MAC.">DHCP starvation?</button>
+        <button class="flashcard" data-answer="Séparer code SQL et paramètres utilisateur.">Pourquoi requête préparée?</button>
+      </div>
+    </section>
+
+    <section class="band last-minute" id="last-minute">
+      <div class="section-heading">
+        <p class="eyebrow">Last Minute Revision</p>
+        <h2>Plan express avant examen</h2>
+        <p>À utiliser dans la dernière heure: pas de lecture passive, uniquement rappel actif.</p>
+      </div>
+
+      <div class="last-grid">
+        <article data-search>
+          <h3>10 minutes - Définitions</h3>
+          <p>Réciter: actif, vulnérabilité, menace, attaque, risque, contre-mesure, DIC, authenticité, non-répudiation, traçabilité.</p>
+        </article>
+        <article data-search>
+          <h3>10 minutes - Classifications</h3>
+          <p>Interruption/interception/modification/fabrication. Passif/actif. Interne/externe. Préventif/détectif/correctif.</p>
+        </article>
+        <article data-search>
+          <h3>10 minutes - Crypto</h3>
+          <p>Symétrique rapide mais clé partagée. Asymétrique lent mais résout échange. Hash = empreinte. Signature = hash + clé privée. PKI = confiance.</p>
+        </article>
+        <article data-search>
+          <h3>10 minutes - Commandes</h3>
+          <p><code>chmod</code>, <code>chown</code>, <code>chgrp</code>, <code>useradd</code>, <code>passwd</code>, <code>usermod -aG</code>, <code>userdel -r</code>, <code>chage -M</code>, <code>getfacl</code>, <code>setfacl</code>.</p>
+        </article>
+        <article data-search>
+          <h3>10 minutes - Réseau</h3>
+          <p>ARP spoofing = faux mapping IP/MAC. MAC flooding = CAM saturée. SYN flood = demi-connexions. DHCP starvation = pool vide. VPN = tunnel chiffré.</p>
+        </article>
+        <article data-search>
+          <h3>10 minutes - SQL</h3>
+          <p><code>GRANT</code>, <code>REVOKE</code>, rôles, cascade, TLS, journaux, <code>OR '1'='1</code>, requêtes préparées.</p>
+        </article>
+      </div>
+
+      <div class="exam-alert" data-search>
+        <h3>Réponses très probables à savoir formuler</h3>
+        <p><strong>Pourquoi la sécurité est importante?</strong> Protection des informations sensibles, continuité, confiance client, image, réduction des risques.</p>
+        <p><strong>Comment choisir une contre-mesure?</strong> Identifier actif, vulnérabilité, menace, probabilité, impact, puis choisir prévention/détection/correction.</p>
+        <p><strong>Pourquoi les logs doivent être protégés?</strong> Pour empêcher la falsification des traces et garantir traçabilité et non-répudiation.</p>
+        <p><strong>Pourquoi TLS dans une BD?</strong> Pour éviter interception, usurpation et modification des échanges client-serveur.</p>
+      </div>
+    </section>
+  </main>
+
+  <script src="script.js?v=20260523"></script>
+</body>
+</html>
