@@ -575,29 +575,62 @@ p {
 }
 
 @media (max-width: 860px) {
+  html,
+  body {
+    /* Mobile responsive fix: block page-level horizontal overflow while preserving inner tab scrolling. */
+    max-width: 100%;
+    overflow-x: hidden;
+  }
+
   .sidebar {
     position: sticky;
     top: 0;
     width: 100%;
+    max-width: 100%;
     max-height: none;
     border-right: 0;
     border-bottom: 1px solid var(--line);
+    overflow: hidden;
   }
 
   .nav-list {
+    /* Mobile responsive fix: keep the tab row inside the viewport and let only the tabs scroll horizontally. */
+    display: flex;
+    flex-wrap: nowrap;
+    width: 100%;
+    max-width: 100%;
+    min-width: 0;
     grid-auto-flow: column;
     grid-auto-columns: max-content;
     overflow-x: auto;
     overflow-y: hidden;
-    padding-bottom: 0.25rem;
+    padding: 0 0 0.35rem;
+    scroll-snap-type: x proximity;
+    -webkit-overflow-scrolling: touch;
+    overscroll-behavior-x: contain;
+    scrollbar-width: thin;
+  }
+
+  .nav-list a {
+    /* Mobile responsive fix: each tab keeps its label readable without forcing page-level overflow. */
+    flex: 0 0 auto;
+    max-width: min(72vw, 18rem);
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    scroll-snap-align: start;
   }
 
   .sidebar-actions {
     grid-template-columns: 1fr 1fr;
+    width: 100%;
+    max-width: 100%;
   }
 
   .main-shell {
     margin-left: 0;
+    max-width: 100%;
+    overflow-x: hidden;
   }
 
   .hero,
@@ -623,6 +656,27 @@ p {
 @media (max-width: 580px) {
   .brand {
     align-items: flex-start;
+    min-width: 0;
+  }
+
+  .brand > div {
+    min-width: 0;
+  }
+
+  .brand strong,
+  .brand small {
+    overflow-wrap: anywhere;
+  }
+
+  .sidebar {
+    /* Mobile responsive fix: softer spacing keeps the sticky top area compact on 320-425px screens. */
+    gap: 0.9rem;
+    padding: 1rem;
+  }
+
+  .sidebar-search,
+  .sidebar-search input {
+    max-width: 100%;
   }
 
   .flow-map,
@@ -640,10 +694,30 @@ p {
 
   .sidebar-actions {
     grid-template-columns: 1fr;
+    gap: 0.55rem;
   }
 
   .concept-block summary,
   .quiz-card summary {
     align-items: flex-start;
+  }
+}
+
+@media (max-width: 425px) {
+  .nav-list {
+    /* Mobile responsive fix: avoid edge-to-edge cramped tabs while preserving horizontal scroll. */
+    gap: 0.45rem;
+  }
+
+  .nav-list a {
+    max-width: 68vw;
+    padding-inline: 0.75rem;
+  }
+}
+
+@media (max-width: 360px) {
+  .nav-list a {
+    /* Mobile responsive fix: 320px devices get narrower tabs instead of page overflow. */
+    max-width: 64vw;
   }
 }
